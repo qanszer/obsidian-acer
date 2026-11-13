@@ -18,9 +18,12 @@ Tags: [[School]], [[Coding]], [[Kotlin]]
 7 - Github repository
 8 - Firebase implementation (add)
 9 - Firebase (full CRUD)
+10 - Firebase Login
+11 - 
+12 - Full Final Project
 
 Midterms
-- 
+
 
 
 ---

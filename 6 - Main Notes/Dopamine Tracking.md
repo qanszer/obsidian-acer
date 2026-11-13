@@ -7,13 +7,7 @@ Tags: [[Healthy-Living]], [[Tracking]]
 
 # Personal Dopamine Tracking
 
-![[IMG_2020.jpeg]]
-
-
-
-
 ---
-
 ## Year 2026
 
 ### September
@@ -42,24 +36,48 @@ Tags: [[Healthy-Living]], [[Tracking]]
 
 ### October
 
-| Action                                     | 1   | 2   | 12  | 25  | 26  | 30  |
+| Action                                     | 1   | 12  | 25  | 26  | 30  | 31  |
 | ------------------------------------------ | --- | --- | --- | --- | --- | --- |
 |                                            |     |     |     |     |     |     |
 | Cocaine                                    |     |     |     |     |     |     |
-| Porn                                       | ☑︎  |     | ☑︎  |     |     |     |
+| Porn                                       | ☑︎  | ☑︎  |     |     |     | ☑   |
 | Binging alcohol                            |     |     |     |     |     |     |
 | Gambling/betting                           |     |     |     |     |     |     |
-| Doomscrolling                              | ☑︎  |     | ☑︎  |     |     |     |
+| Doomscrolling                              | ☑︎  | ☑︎  |     |     |     | ☑   |
 | Pointless phone checks                     | ☑︎  |     |     |     |     |     |
-| Eating refined ultraprocessed foods        | ☑︎  |     |     |     | ☑   | ☑   |
+| Eating refined ultraprocessed foods        | ☑︎  |     |     | ☑   | ☑   | ☑   |
 | Getting angry at strangers in the internet |     |     |     |     |     |     |
 |                                            |     |     |     |     |     |     |
-| Embracing boredom and destimulating        |     |     | ☑︎  | ☑   | ☑   | ☑   |
-| Reading fiction/nonfiction books           | ☑︎  |     | ☑︎  | ☑   | ☑   | ☑   |
+| Embracing boredom and destimulating        |     | ☑︎  | ☑   | ☑   | ☑   | ☑   |
+| Reading fiction/nonfiction books           | ☑︎  | ☑︎  | ☑   | ☑   | ☑   | ☑   |
 | Bathing in cold water                      |     |     |     |     |     |     |
-| Challenging workouts                       |     |     |     | ☑   |     | ☑   |
-| Cleaning the house first thing             |     |     |     | ☑   |     | ☑   |
-| Walking in forests tech-free               |     |     | ☑︎  |     |     |     |
-| Contributing to others                     | ☑︎  |     | ☑︎  |     |     | ☑   |
-| Mastering a skill                          | ☑︎  |     | ☑︎  | ☑   | ☑   | ☑   |
+| Challenging workouts                       |     |     | ☑   |     | ☑   |     |
+| Cleaning the house first thing             |     |     | ☑   |     | ☑   | ☑   |
+| Walking in forests tech-free               |     | ☑︎  |     |     |     |     |
+| Contributing to others                     | ☑︎  | ☑︎  |     |     | ☑   | ☑   |
+| Mastering a skill                          | ☑︎  | ☑︎  | ☑   | ☑   | ☑   | ☑   |
 |                                            |     |     |     |     |     |     |
+
+### November
+
+| Action                                     | 1   | 2   | 6   |
+| ------------------------------------------ | --- | --- | --- |
+|                                            |     |     |     |
+| Cocaine                                    |     |     |     |
+| Porn                                       |     | ☑︎  |     |
+| Binging alcohol                            |     |     |     |
+| Gambling/betting                           |     |     |     |
+| Revenge bedtime procrastination            |     |     |     |
+| Pointless phone checks                     |     |     |     |
+| Eating refined ultraprocessed foods        |     |     |     |
+| Getting angry at strangers in the internet |     |     |     |
+|                                            |     |     |     |
+| Embracing boredom and destimulating        | ☑︎  | ☑︎  | ☑︎  |
+| Reading fiction/nonfiction books           | ☑︎  | ☑︎  | ☑︎  |
+| Bathing in cold water                      |     |     |     |
+| Challenging workouts                       |     | ☑︎  | ☑︎  |
+| Cleaning the house first thing             |     |     |     |
+| Walking in forests tech-free               |     |     |     |
+| Contributing to others                     | ☑︎  |     | ☑︎  |
+| Mastering a skill                          |     |     | ☑︎  |
+|                                            |     |     |     |

@@ -9,6 +9,46 @@ Tags: [[Christianity]], [[Reflection]], [[Healthy-Living]], [[Thoughts]]
 
 List of good and great things God has done to me so that I can look back on how good He has been to me.
 
+
+November 6, 2026
+- Thankful that tech eng was more or less enjoyable this time
+- Thankful that I came to tech eng on time even though I thought I would be late
+- Really thankful that eli can now sleep properly again and can focus on her schoolworks, and that she's started to value sleep more now
+- Thankful that 17-18 became holidays so that I can attend the True Life Retreat
+
+November 5, 2026
+- Grateful for the peaceful piano by niwamori right now
+- Thankful that I arrived in one piece safe n sound from school
+- I was able to workout for today, catching up from yesterday's missed workout
+
+November 4, 2026
+- Happy for the new theme of my phone and laptop
+- I finished the long assignment of technical english after many procrastinations
+
+November 3, 2026
+- Great morning because I got sunlight, was able to read the bible, and read mere christianity, and start this gratitude journal to start my day
+- Grateful for my good night's sleep
+- That I have a great workstation setup
+
+November 2, 2026
+- Great short date with eli (tried out the couples app)
+- Was able to workout albeit late at night
+- Nice wind down routine
+- Great food cooked by ate
+- Nice learnings from chapter 9 of mere christianity
+
+November 1, 2026
+- Had a sweet midnight talk with eli because of motmot
+- Had great and quality family time; we ate out at Bok Chicken near BF Homes
+- Had the opportunity to glorify God by continuing the realtalk module with Khyle, we just finished session 4 now
+- Had a great fit combination today
+
+---
+### October
+
+October 31, 2026
+- Happy that we had a great dgroup session with my disciples today and that I got to glorify God through our dgroup
+
 October 30, 2026
 - I got to eat icecream. I did not really enjoy it because it was rocky road but icecream is icecream. Thanks Lord and kuya noynoy
 - I also got to eat 2 melonas

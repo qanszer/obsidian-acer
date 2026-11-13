@@ -55,6 +55,18 @@ Tags: [[Eli]], [[Thoughts]]
 
 
 
+https://play.google.com/store/apps/details?id=com.getpaired.app&hl=en_ZA
+
+https://cjcounseling.com/can-an-app-improve-relationship
+
+https://www.businesswire.com/news/home/20201112005199/en/Talkspace-Announces-Acquisition-of-Leading-Relationship-Counseling-App-Lasting
+
+https://www.mobileappdaily.com/products/best-apps-for-couple
+
+https://play.google.com/store/apps/details?id=com.hip.happycouple&hl=en
+
+https://www.reddit.com/r/LDR/comments/pheojo/any_ldr_anniversary_ideas/
+
 
 
 

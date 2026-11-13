@@ -266,3 +266,22 @@ types
     - hardest to publish
 - mixed
     - types: convergent parallel, explanatory sequential(quanti first), exploratory sequential(quali first)
+
+
+---
+
+## Midterm
+
+
+### 11/10/26
+
+Midterm exam score
+
+test 1(x2) 23
+text 2 (x10) 17 34
+
+
+7 slides
+title
+rationale
+sop

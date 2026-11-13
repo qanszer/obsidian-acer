@@ -4,31 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "9efa3937962505b6",
+        "id": "ae1a5affe922ea6f",
         "type": "tabs",
         "children": [
           {
-            "id": "4a0a21b08b0bbf2d",
+            "id": "31f12a37a0d490d8",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "6 - Main Notes/Gratitude Journal.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": true,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Gratitude Journal"
+              "title": "New tab"
             }
           }
         ]
@@ -125,7 +111,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "6 - Main Notes/Gratitude Journal.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -203,7 +188,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 234.76544189453125
+    "width": 261.1207275390625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -224,35 +209,35 @@
       "pinned-notes:Quotes": false
     }
   },
-  "active": "4a0a21b08b0bbf2d",
+  "active": "31f12a37a0d490d8",
   "lastOpenFiles": [
-    "6 - Main Notes/Dopamine Tracking.md",
+    "6 - Main Notes/AI Prompts.md",
+    "6 - Main Notes/Things About Her.md",
+    "3 - Tags/Eli.md",
+    "6 - Main Notes/Technical English.md",
+    "6 - Main Notes/Mobile Development.md",
+    "6 - Main Notes/Askly Project.md",
     "6 - Main Notes/Gratitude Journal.md",
     "6 - Main Notes/Worn Clothing Logs.md",
-    "6 - Main Notes/Device Setup.md",
+    "6 - Main Notes/Dopamine Tracking.md",
     "6 - Main Notes/Dgroup Learnings.md",
     "6 - Main Notes/Theology 3.md",
-    "6 - Main Notes/AI Prompts.md",
+    "6 - Main Notes/Device Setup.md",
+    "6 - Main Notes/Valentines Ideas.md",
+    "6 - Main Notes/Malachi - Be Ready for His Coming.md",
+    "6 - Main Notes/Special Event Date Ideas.md",
+    "6 - Main Notes/Quotes.md",
+    "6 - Main Notes/All Installed Software.md",
+    "6 - Main Notes/Bible Verse Logs.md",
+    "1 - Rough Notes/Quick Note.md",
+    "5 - Template/Dopamine Template.md",
     "3 - Tags/Customization.md",
     "6 - Main Notes/Terminal Commands.md",
-    "6 - Main Notes/Askly Project.md",
-    "6 - Main Notes/Quotes.md",
     "6 - Main Notes/Promises of God.md",
-    "6 - Main Notes/Bible Verse Logs.md",
-    "6 - Main Notes/Technical English.md",
-    "3 - Tags/Eli.md",
-    "1 - Rough Notes/Quick Note.md",
-    "6 - Main Notes/Special Event Date Ideas.md",
     "3 - Tags/Thoughts.md",
     "6 - Main Notes/Her Interests.md",
     "6 - Main Notes/My Interests.md",
-    "6 - Main Notes/Side Quests from the Internet.md",
     "Media/Pasted image 20261020232214.png",
-    "2 - Source Material/Articles/1 Science-Based Deep Work.md",
-    "6 - Main Notes/IAS 1.md",
-    "6 - Main Notes/Odin advice for capstone time crunch.md",
-    "6 - Main Notes/Git Commands.md",
-    "6 - Main Notes/Mobile Development.md",
     "Media/IMG_2020.jpeg",
     "Media/IMG_2428.jpeg",
     "Media/Pasted image 20260907200736.png",

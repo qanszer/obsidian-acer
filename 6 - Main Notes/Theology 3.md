@@ -714,3 +714,63 @@ This sacrament is a way to experience God's grace through human senses. It provi
 **Conclusion**
 
 While sickness and death are often frightening topics that people prefer to avoid, the Anointing of the Sick serves as a tangible reminder of God's promise. It assures believers that they do not have to face suffering alone, providing courage and hope through the prayers of the Church.
+
+
+
+# matrimony
+
+Marriage
+- covenant by which a man and woman establish between themselves a partnership of love for the whole life
+- 
+
+Insitution of rhe sacrament
+- matthew 19:5-6 - the two become one flesh fherefore what God made rogether, none can separate
+- minister 
+	- spouses
+	- deacon, priest, and bishop only assist
+- matter
+	- exchange of consent - human act to agree
+- form - the things both spouses say (i do) as well as the questions by the priest
+- only death can separate them; so if one spouse dies the widow can marry another
+- essential properties
+	- unity
+	- indissolubility
+	- openness to life
+- essential purpose
+	- good of spouses - benefits like philhealth
+	- procreation and education of children
+- witnesses in marriage
+	- requires two witnesses usually man and woman chosen by spouses
+	- should be baptized catholics
+
+civil marriage
+- judge
+- married in the eyes of man
+
+sacramental marriage
+- married in the eyes of people, and in the eyes of God
+
+legal separation
+- allows spouses to live separately, but still married
+
+divorce
+- legal dissolution of valid civil marriage
+
+annulment
+- declaration that a certain marriage was null and void from the beginning; it never existed; costly
+
+marriage banns
+- public announcement of incoming marriage
+- should be posted for 3 weeks (consecutive sundays) at the bulletin board of the church
+- ensures that the spouses are not problematic deemed by the public who see the announcement
+
+impediments
+- obstacles that render marriage incapable
+- age
+	- phil - both 18 and needs parents consent between 18-21
+- mixed marriage - catholic and baptized non catholic
+- disparity of cult - cathof and non baptized person
+- consanguinity - allowed marriage within relatives
+
+simple and practical
+

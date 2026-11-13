@@ -1,11 +1,11 @@
-| Action                                     | 2   | 1︎  |
+| Action                                     | 1   | 2   |
 | ------------------------------------------ | --- | --- |
 |                                            |     |     |
 | Cocaine                                    |     |     |
 | Porn                                       |     |     |
 | Binging alcohol                            |     |     |
 | Gambling/betting                           |     |     |
-| Doomscrolling                              |     |     |
+| Revenge bedtime procrastination            |     |     |
 | Pointless phone checks                     |     |     |
 | Eating refined ultraprocessed foods        |     |     |
 | Getting angry at strangers in the internet |     |     |

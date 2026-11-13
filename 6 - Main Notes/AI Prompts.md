@@ -21,7 +21,7 @@ Ask me questions using AskUserQuestion before you start. I want to insertTaskHer
 ```
 
 ```
-Complete this activity for me. Humanize your answers and make them student like. Don't use em dash and don't end with a period on questions with a short answer (1-4 words). For the parts you can't answer yourself, give concise steps for me to do them.
+Complete this activity for me. Humanize your answers and make them student like. Don't use em dash and don't end with a period on questions with a short answer (1-4 words). Shorten your answers as much as possible but without sacrificing the conversational flow of the answers. For the parts you can't answer yourself, give concise steps for me to do them.
 ```
 
 

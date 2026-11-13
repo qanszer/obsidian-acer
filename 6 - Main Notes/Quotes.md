@@ -131,3 +131,7 @@ Everything you’re mildly irritated by right now is something somebody is prayi
 The noise, the mess, the people who need something from you—that’s not the stuff that is getting in the way of your life—that, is, your life. 
 
 
+The grass is greener where you water it.
+
+
+Regret creeps in when we start to romanticize the path of the unknown we didn't choose.

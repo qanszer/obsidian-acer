@@ -10,6 +10,7 @@ Tags: [[Eli]]
 - Likes being called babe (especially in public)
 - Eats food while lying down sometimes
 - Eating blocks of ice is her guilty pleasure
+- Dislikes chopsuey
 
 
 ### Eli's Life Verses
