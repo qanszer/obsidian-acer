@@ -717,13 +717,12 @@ While sickness and death are often frightening topics that people prefer to avoi
 
 
 
-# matrimony
+## Sacrament of Matrimony
 
-Marriage
+Marriage/matrimony
 - covenant by which a man and woman establish between themselves a partnership of love for the whole life
-- 
 
-Insitution of rhe sacrament
+Insitution of the sacrament
 - matthew 19:5-6 - the two become one flesh fherefore what God made rogether, none can separate
 - minister 
 	- spouses
@@ -773,4 +772,102 @@ impediments
 - consanguinity - allowed marriage within relatives
 
 simple and practical
+
+## Sacrament of Holy Orders
+
+Common worries
+- not as secured as he gets old
+- no wife
+- no money
+
+why are some men still entering the priesthood?
+how imoortant are priests in the church?
+
+3 fold mission when baptized as babies
+1. king
+2. prophet
+3. priest
+
+common priesthood vs ministerial priesthood
+- worshipping God
+- offering one’s life to God
+- praying for others
+- administering the sacraments and others
+- governing the church
+
+ordained men 
+- sacrament of holy orders
+- they are the priests
+- in persona christi - in the person of Christ
+- we should see Jesus from them
+
+holy orders
+- sacrament through which a male catholic is consecrated deacon, priest, or bishop for the perduring until the end of tine the sacred ministry by christ to his apostles
+- successor of Christ’s apostles
+- latin order is ordo - order rank class
+- deacon -> priest > bishop
+- also inown as ordination
+- ancient rome: a civil appointment
+- institution 
+	- during last supper
+- clergy - greek kleros meaning portion
+- 3 degrees of holdy orders
+	- first degree: deacons/deaconate
+		- greek diakonos meaning servant
+		- mission is to care for the needy and serve the church
+		- utusan
+		- read the Gospel and give homily during mass
+		- teaching catechism
+		- administer baltism and assist at marriage
+		- distributing the eucharist
+		- bringing the viaticum to dying (oscha)
+	- second degree: priests/presbyterate
+		- greek presbyteros meaning elder
+		- mission is to administer idk
+		- govern the parish
+		- catechizing
+		- celebrate the mass
+		- administer reconciliation and anointing of the sick
+		- visit the families
+		- laying the dead to rest
+	- third degree: bishop/episcopate
+		- greek episkopos meaning supervisor
+		- teach and govern the flock
+		- ring - sign of his fidelity to church
+		- miter and crosier - sign of his authority and jurisdiction
+		- bishop of the diocese
+			- official see: cathedral
+			- latin cathedra meaning chair and only bishop can sit there
+		- successors of the apostles
+- minister - bishops
+- matter - laying of hands
+- form - for deacon “words to say by deacon…”
+- 2 graces
+	- incorporation in holy orders - rntolled in respective orders with corresponding rights and duties
+	- sacred character - you are a priest forever
+
+why can women not be ordained?
+- clearly are all successors of 12 apostles which are all men
+- the clergy act in persona christi and christ is a man
+
+why can they not be married?
+- to imitate Jesus
+- to follow the example of the apostles
+
+lay faithful - pray for the priests
+
+vocation
+- latin word vocare meaning to call
+- universal call to holiness
+	- to know, love, and serve God
+	- we are all called to love as God loves
+- each of these vocations is equal in the eyes of God as long as they try their best to be holy
+
+3 vocations in life
+1. single life
+	- pray, read bible, etc
+2. married life
+3. religious life/priesthood - nuns and priests
+
+to find our purpose in life
 

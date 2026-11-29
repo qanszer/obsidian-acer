@@ -137,3 +137,14 @@ To build any screen from a Figma file, you don't need absolute positioning. You 
 3. **Stacking Text:** Inside that `Row`, the user's name is usually placed directly above their bio. That means the text section is a `Column` nested inside the `Row`.
     
 4. **Floating/Overlapping Elements:** If a floating action button is pinned over the bottom of a scrolling list, or a red notification badge overlaps a bell icon, wrap both in a `Box` and use `Modifier.align()` on the child element to pin it exactly where it belongs.
+
+
+---
+
+backend asp.net
+frontend angularjs
+css materialize(not boostrap)
+database entity framework
+
+cms
+dashboard

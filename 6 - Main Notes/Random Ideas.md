@@ -39,3 +39,11 @@ Offer services of changing the overall design and layout of badly designed exist
 
 
 Make a contraption for jeeps where passengers can press a button to signal the driver to stop. This is for drivers who have hearing problems and passengers who dont want to shout to stop the jeep.
+
+
+
+### Quotes
+
+Cross-platform app wherein the user's device will send random quote notifications throughout the day with the user's own list of quotes that they will input into the system. This can also be a widget.
+
+As for the inputting, it can be one quote at a time or a list of quotes in a certain format. If the user's list is not in the certain format, I should have a built in formatter maybe or just recommend them to use AI to format it as needed.

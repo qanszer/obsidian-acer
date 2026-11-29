@@ -9,8 +9,9 @@
     "pageSize": "Letter",
     "landscape": false,
     "margin": "0",
-    "downscalePercent": 72
+    "downscalePercent": 65
   },
   "promptDelete": false,
-  "showUnsupportedFiles": false
+  "showUnsupportedFiles": false,
+  "readableLineLength": true
 }

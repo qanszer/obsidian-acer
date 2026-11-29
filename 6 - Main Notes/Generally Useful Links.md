@@ -52,3 +52,16 @@ Great resource for group icebeakers to get to know each other
 #### 15. Netlify
 https://www.netlify.com/
 Idk what it does but it was used to quickly make a website for the job I applied for (linewise)
+#### 16. Immich
+https://immich.app/
+Self-hosted gallery app similar to google photos to access photos and videos on all devices
+#### 17. Sure
+https://sure.am/
+Self-hosted personal finance and wealth management app
+#### 18. Securo
+https://www.usesecuro.com/en
+Another self-hosted personal finance and wealth management app
+#### 18. Other Finance Management Apps
+https://www.youtube.com/watch?v=ZtdwAUgGpD4
+Tier list of many finance management apps
+

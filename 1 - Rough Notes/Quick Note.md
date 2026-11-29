@@ -5,21 +5,102 @@
 - discuss mailbox or lalamove for courier
 
 
-### 1. Products Migration Columns
+Settle these with your group first
 
-I would include the auto-incrementing id and timestamps, along with a foreign key column for the category using `foreignId('category_id')->constrained()`. For the product details, I would add a string column for the name and a decimal column for the price.
+- The Likert scale: how many points, and what each point means. Your paper does not say yet.
+    
+- The statistical treatment: frequency, percentage, and mean fit your three questions. Add more only if an objective needs it, such as comparing year levels.
+    
+- Whether data are collected once. That is what makes the study cross-sectional.
+    
+- Tense. Your Scope mixes "used" and "is collected", so pick one and match the rest of the paper.
+    
+- Your adviser's required headings and section order.
 
-### 2. Product Model Relationships
 
-In the Product model, I will define a `category()` method that returns `$this->belongsTo(Category::class)`. Then I will add a `reviews()` method that returns `$this->hasMany(Review::class)` to handle the product feedback records.
 
-### 3. Validation Rules
+Practical Ways to Ease the Anticipation
 
-For creating a product, I would set the name as `required|string|max:255` and the price as `required|numeric`. I will also validate that the `category_id` is `required|exists:categories,id` to ensure it links to an existing category.
+- **Practice out loud and anticipate questions:** Rehearse explaining your main points aloud and prepare answers for tough or unexpected questions so you rely less on memory under pressure.
 
-### 4. Blade Directive
+- **Reframe the defense:** View it as a discussion about your work or a chance to share what you know rather than a personal attack. As noted by [Mayo Clinic](https://www.mayoclinic.org/diseases-conditions/specific-phobias/expert-answers/fear-of-public-speaking/faq-20058416), challenging worst-case worries and picturing a successful session can ease performance fears.
 
-I would use the `@csrf` directive inside the form to securely include the CSRF token. Laravel requires this protection on all POST forms so our application stays safe from cross-site request forgery.
+- **Use slow breathing:** Taking a few slow, deep breaths before and during the presentation helps calm your physical stress response. 
+
+- **Allow brief pauses:** Taking a few seconds to think before answering a question feels much longer to you than to the room and helps keep your thoughts clear.
+
+
+
+
+
+This proposal aims to cover the head office network of Care Center Clinic under Metro Sanitas Corporation with the utilization of Cisco Packet Tracer. It would focus on the head office’s departments in the company and the devices it uses, services that they utilize and security measures that would be needed in a proper network infrastructure. This proposal would cover:
+
+  
+
+1. Network Design
+    
+2. IP Addressing and VLSM
+    
+3. VLANs and trunking 
+    
+4. Inter–VLAN routing with ACLs
+    
+5. DHCP 
+    
+6. DNS 
+    
+7. File and Backup Services
+    
+8. STP 
+    
+9. EtherChannel
+    
+10.  HSRP
+    
+11.  Switchport Security 
+    
+12.  Guest Wi-Fi isolation
+
+13.  Testing and Verification
+
+
+### Limitations
+
+The proposal would be conducted on Cisco Packet Tracer, certain constraints apply to how closely the network behaves, operates and how it can be represented in the actual office setting. Those limitations include:
+
+  
+
+1. Simulated Environment
+    
+2. Number of simulated devices
+    
+3. Security against real world attacks
+    
+4. Simplified wireless setup
+
+
+
+
+
+
+
+AI-assisted coding tools - Any of the generative AI tools used by BSIT students forwriting, explaining, checking, or correcting code. These include but are not limited to ChatGPT, GitHub Copilot, and Gemini. For this study, this refers to any generative AI application that the respondent has used for coding.
+
+Code comprehension - Students’ ability to read a piece of code, understand what it does and how it works, and explain why it produces the resulting output. In this study, code comprehension refers to the extent to which students felt that they could successfully read, trace, and explain code, including AI-generated code.
+
+Debugging skills - Students’ ability to identify and correct errors (e.g., syntax, logic, runtime) in code. In this study, it refers to the respondent’s self-rated ability to identify and fix errors in code with or without the use of AI tools.
+
+Generative AI - Artificial Intelligence systems that can generate new content (e.g., text, code) based on prompts given in natural language. In this study, it refers to the technology behind AI-assisted coding tools.
+
+IT students - Students enrolled in the BSIT program of Adamson University in all year levels. These are the respondents of the study.
+
+Logic formulation - The ability of a student to plan how a program should be written and how a given problem can be solved (using e.g. conditions, loops, algorithms). This includes formulating the logic and structure of a program, both prior to and during coding. In this study, it refers to the extent to which a respondent formulates the logic and structure of a solution to a programming problem.
+
+Perceived impact - The subjective perception of respondents on the impact of AI-assisted coding tools on their programming ability. It may be positive, negative, or none. This study measures it through respondents’ responses to questionnaires.
+
+Programming proficiency - An individual’s comprehensive skill in correctly creating, interpreting, and modifying code. In the context of this study, programming proficiency is further divided into four dimensions: syntax mastery, logic formulation, debugging skills, and code comprehension.
+
+Syntax mastery - The ability of a student to write code that abides by the formatting rules of a given programming language, without requiring external assistance for correction. For this research, it specifically denotes the respondent’s self-assessed ability to write properly formatted code independently, without the aid of AI tools.
 
 
 

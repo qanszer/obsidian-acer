@@ -1,7 +1,8 @@
 {
-  "cssTheme": "Vanilla AMOLED",
+  "cssTheme": "Another Nord",
   "accentColor": "#87b0c4",
   "theme": "obsidian",
   "interfaceFontFamily": "Verdana",
-  "textFontFamily": "Verdana"
+  "textFontFamily": "Verdana",
+  "showRibbon": true
 }

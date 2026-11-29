@@ -285,3 +285,9 @@ text 2 (x10) 17 34
 title
 rationale
 sop
+
+
+
+
+Capstone advice from sir rizal dapat
+- 

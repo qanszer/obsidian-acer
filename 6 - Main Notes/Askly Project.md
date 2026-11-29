@@ -276,6 +276,48 @@ Theme preview tiles in Settings  #f4f1ea, #16140f, #1c1a15, #efe9dc, #b3512d
 Plus Jakarta Sans, system-ui, sans-serif
 
 
+iconButton - 48, 22
+subheader - 15
+header - 30
+sortText - 12
+infoText - 14
+
+
+```kotlin
+data class AsklyTypography(  
+    val hero: TextStyle,          // Menu hero headline  
+    val codeInput: TextStyle,     // Join-code entry letter tiles  
+    val signInTitle: TextStyle,   // Sign-in title  
+    val screenTitle: TextStyle,   // Join/create title, large code tiles  
+    val pageTitle: TextStyle,     // Page header title  
+    val headline: TextStyle,      // Empty-state title, small code tiles  
+    val sectionTitle: TextStyle,  // Section headers, sheet titles, stat numbers  
+    val title: TextStyle,         // Dialog / empty card titles  
+    val cardTitle: TextStyle,     // Class card title  
+    val inputLarge: TextStyle,    // Question composer textarea  
+    val lead: TextStyle,          // Menu subtitle  
+    val body: TextStyle,          // Question text, paragraphs  
+    val bodyMedium: TextStyle,    // Buttons, list row titles  
+    val label: TextStyle,         // Form labels, text buttons  
+    val secondary: TextStyle,     // Subtitles, descriptions  
+    val count: TextStyle,         // Vote / question counts (tabular)  
+    val chip: TextStyle,          // Filter chips, segmented control  
+    val footnote: TextStyle,      // Card subtitles  
+    val caption: TextStyle,       // Meta, helper, timestamps  
+    val captionMedium: TextStyle, // Small pill buttons  
+    val badge: TextStyle,         // Status chips  
+    val eyebrow: TextStyle,       // UPPERCASE eyebrow labels  
+    val micro: TextStyle,         // UPPERCASE micro labels  
+)
+```
+
+```kotlin
+CompositionLocalProvider(LocalAsklyTypography provides asklyTypography(userSetting)) { App() }
+
+Text("What is entropy?", style = LocalAsklyTypography.current.body)
+Text("LIVE".uppercase(), style = LocalAsklyTypography.current.eyebrow) // remember to uppercase
+```
+
 ---
 
 Askly

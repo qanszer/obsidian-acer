@@ -18,17 +18,17 @@ These items often have a "barrier" (like an undershirt) or are made of sturdier 
 | ------------------------ | --- | ------- |
 | Orange black hoodie      | 5   | 0       |
 | Overflow black hoodie    | 5   | 0       |
-| Striped black sweater    | 5   | 1       |
-| Athlete dark gray hoodie | 5   | 3       |
+| Striped black sweater    | 5   | 0       |
+| Athlete dark gray hoodie | 5   | 0       |
 | Small gray hoodie        | 5   | 0       |
 | Gray plain sweater       | 5   | 1       |
-| Beige turtleneck         | 4   | 2       |
+| Beige turtleneck         | 4   | 0       |
 | Light gray turtleneck    | 4   |         |
 | Dark gray turtleneck     | 4   |         |
 | Beige chino pants        | 7   |         |
-| Beige slacks             | 7   | 1       |
-| Black slacks             | 7   | 0       |
-| White slacks             | 3   | 1       |
+| Beige slacks             | 7   | 0       |
+| Black slacks             | 7   | 1       |
+| White slacks             | 3   | 0       |
 
 
 ---

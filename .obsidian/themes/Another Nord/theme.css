@@ -115,7 +115,7 @@ body
     --text-accent-hover:             #a7e5f7;
 
     --tag-color:                     var(--frost0);
-    --tag-background:                #262b36;
+    --tag-background:                #21242b;
     --tag-background-hover:          var(--dark1);
 
     --titlebar-text-color-focused:   var(--light1);
@@ -143,7 +143,7 @@ body
     --flashing-background:           rgba(var(--frost0_x), 0.3);
 
     --code-normal:                   var(--light3);
-    --code-background:               #262b36;
+    --code-background:               #21242b;
 
     --mermaid-note:                  var(--frost3);
     --mermaid-loopline:              var(--frost1);
