@@ -68,7 +68,7 @@
   "stackOnNarrow": true,
   "narrowWidth": 700,
   "disableExternalCalls": false,
-  "openIn": "tab",
+  "openIn": "same",
   "openInOverrides": {
     "link": "default",
     "search": "default",

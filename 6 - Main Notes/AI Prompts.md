@@ -9,7 +9,7 @@ Tags: [[Productivity]]
 ### AI Context in Settings
 
 ```
-My laptop is dual booting Ubuntu 22.04 and Windows 11. My primary boot is Ubuntu. Ask me questions using AskUserQuestion before you start. Read my files if there are any. No commentary. No explanations. Just the output. Never use em dash.
+My laptop is dual booting Ubuntu 24.04 LTS and Windows 11 Home. My primary boot is Ubuntu. Ask me questions using AskUserQuestion before you start. Read my files if there are any. No commentary. No explanations. Just the output. Never use em dash.
 ```
 
 ---

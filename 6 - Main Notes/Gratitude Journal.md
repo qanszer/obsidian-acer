@@ -10,6 +10,11 @@ Tags: [[Christianity]], [[Reflection]], [[Healthy-Living]], [[Thoughts]]
 List of good and great things God has done to me so that I can look back on how good He has been to me.
 
 
+November 30, 2026
+- Grateful that I have progress on the askly project for today again
+- Thankful for the food I've eaten
+- Thankful for my responsible groupmates on networking 2 and project management
+
 November 29, 2026
 - Nice to attempt to start this journal again.
 - Really grateful to God for intervening last wednesday so that I could attend and perform both the Soran Bushi dance performance and the Networking 2 Final Defense on time even though the circumstances were very tricky and I could have missed either of them. Thank you Lord

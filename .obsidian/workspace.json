@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "c13d1173d518be26",
+        "id": "df5ef0e8099c62a6",
         "type": "tabs",
         "children": [
           {
-            "id": "5ab4ec063c986b16",
+            "id": "d0b76f173e567e09",
             "type": "leaf",
             "state": {
               "type": "hearth-home-view",
@@ -210,11 +210,15 @@
       "hearth:Open Hearth home": false
     }
   },
-  "active": "5ab4ec063c986b16",
+  "active": "d0b76f173e567e09",
   "lastOpenFiles": [
+    "6 - Main Notes/Askly Project.md",
+    "6 - Main Notes/Git Commit Message.md",
+    "6 - Main Notes/Eli&Sevs Archive.md",
+    "6 - Main Notes/AI Prompts.md",
     "6 - Main Notes/Quotes.md",
-    "6 - Main Notes/Random Ideas.md",
     "6 - Main Notes/Gratitude Journal.md",
+    "6 - Main Notes/Random Ideas.md",
     "6 - Main Notes/Bible Verse Logs.md",
     "6 - Main Notes/Dopamine Tracking.md",
     "6 - Main Notes/Worn Clothing Logs.md",
@@ -225,7 +229,6 @@
     "3 - Tags/Reflection.md",
     "6 - Main Notes/Personal Journal.md",
     "6 - Main Notes/2026 Resolutions.md",
-    "6 - Main Notes/Askly Project.md",
     "1 - Rough Notes/Quick Note.md",
     "1 - Rough Notes/Public Speaking.md",
     "6 - Main Notes/Useful Links For Programming.md",
@@ -234,10 +237,7 @@
     "3 - Tags/Internet Learnings.md",
     "3 - Tags/Personal-Learning.md",
     "6 - Main Notes/Book Logs.md",
-    "6 - Main Notes/AI Prompts.md",
     "6 - Main Notes/Special Event Date Ideas.md",
-    "6 - Main Notes/List of Stuff I Want for my Future Home.md",
-    "6 - Main Notes/Generally Useful Links.md",
     "Media/Pasted image 20261020232214.png",
     "Media/IMG_2020.jpeg",
     "Media/IMG_2428.jpeg",
