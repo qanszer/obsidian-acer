@@ -233,8 +233,9 @@ loginctl enable-linger steven
 #!/bin/bash
 
 HIGH_THRESHOLD=80  # Alert to unplug
-LOW_THRESHOLD=30   # Alert to plug in
+LOW_THRESHOLD=40   # Alert to plug in
 ALERT_SOUND="/usr/share/sounds/freedesktop/stereo/alarm-clock-elapsed.oga"
+ALERT_SECONDS=2    # Stop the alert sound after this many seconds
 
 # Flags to prevent repeated alerts
 high_alert_sent=false
@@ -249,7 +250,7 @@ while true; do
     if [ "$status" = "charging" ] && [ "$battery_level" -ge "$HIGH_THRESHOLD" ]; then
         if [ "$high_alert_sent" = false ]; then
             notify-send "🔋 Battery Alert" "Battery is at ${battery_level}%. Please unplug to protect battery health."
-            paplay "$ALERT_SOUND"
+            timeout "$ALERT_SECONDS" paplay "$ALERT_SOUND"
             high_alert_sent=true
         fi
     else
@@ -263,7 +264,7 @@ while true; do
     if [ "$status" = "discharging" ] && [ "$battery_level" -le "$LOW_THRESHOLD" ]; then
         if [ "$low_alert_sent" = false ]; then
             notify-send "⚠️ Battery Low" "Battery is at ${battery_level}%. Please plug in your charger."
-            paplay "$ALERT_SOUND"
+            timeout "$ALERT_SECONDS" paplay "$ALERT_SOUND"
             low_alert_sent=true
         fi
     else
@@ -275,29 +276,11 @@ while true; do
 
     sleep 60
 done
-#!/bin/bash
 
-THRESHOLD=80
-ALERT_SOUND="/usr/share/sounds/freedesktop/stereo/alarm-clock-elapsed.oga"
-
-while true; do
-    # Get battery percentage as an integer
-    battery_level=$(upower -i $(upower -e | grep BAT) | grep percentage | awk '{print $2}' | tr -d '%')
-    
-    # Get charging status
-    status=$(upower -i $(upower -e | grep BAT) | grep state | awk '{print $2}')
-    
-    if [ "$status" = "charging" ] && [ "$battery_level" -ge "$THRESHOLD" ]; then
-        notify-send "🔋 Battery Alert" "Battery level is ${battery_level}%. Please unplug to preserve battery health."
-        paplay "$ALERT_SOUND"
-    fi
-    
-    sleep 60
-done
 ```
 
 
-`water-reminder.sh`:
+`water_reminder.sh`:
 
 ```bash
 #!/usr/bin/env bash
@@ -307,58 +290,48 @@ DBUS_SESSION_BUS_ADDRESS="${DBUS_SESSION_BUS_ADDRESS:-unix:path=/run/user/$(id -
 export DISPLAY
 export DBUS_SESSION_BUS_ADDRESS
 
+# Water reminders: hourly 7am-1pm, every 2 hours 1pm-11pm (11pm covered by bedtime alert)
+WATER_HOURS=(7 8 9 10 11 12 13 15 17 19 21)
+WATER_POPUP_MS=3000
+
+# Epoch of the next occurrence of a given HH:MM
+next_epoch() {
+    local t
+    t=$(date -d "today $1:00" +%s)
+    [ "$t" -le "$(date +%s)" ] && t=$(date -d "tomorrow $1:00" +%s)
+    echo "$t"
+}
+
 while true; do
     NOW=$(date +%s)
-    HOUR=$(date +%-H)
-    MINUTE=$(date +%-M)
-    SECOND=$(date +%-S)
-
-    # Build candidate trigger times for today
-    NEXT=999999999
-
-    # Hourly water/walk reminder — next whole hour
-    SECS_TO_HOUR=$(( (60 - MINUTE) * 60 - SECOND ))
-    [ "$SECS_TO_HOUR" -le 0 ] && SECS_TO_HOUR=3600
-    [ "$SECS_TO_HOUR" -lt "$NEXT" ] && NEXT=$SECS_TO_HOUR
 
     # 22:30 wind down
-    TARGET_2230=$(date -d "today 22:30:00" +%s)
-    SECS_TO_2230=$(( TARGET_2230 - NOW ))
-    [ "$SECS_TO_2230" -le 0 ] && TARGET_2230=$(date -d "tomorrow 22:30:00" +%s) && SECS_TO_2230=$(( TARGET_2230 - NOW ))
-    [ "$SECS_TO_2230" -lt "$NEXT" ] && NEXT=$SECS_TO_2230
+    NEXT=$(next_epoch "22:30")
 
-    # 23:20 sleep now
-    TARGET_2320=$(date -d "today 23:20:00" +%s)
-    SECS_TO_2320=$(( TARGET_2320 - NOW ))
-    [ "$SECS_TO_2320" -le 0 ] && TARGET_2320=$(date -d "tomorrow 23:20:00" +%s) && SECS_TO_2320=$(( TARGET_2320 - NOW ))
-    [ "$SECS_TO_2320" -lt "$NEXT" ] && NEXT=$SECS_TO_2320
+    # 23:00 bedtime
+    T=$(next_epoch "23:00")
+    [ "$T" -lt "$NEXT" ] && NEXT=$T
 
-    sleep "$NEXT"
+    # Water reminders
+    for h in "${WATER_HOURS[@]}"; do
+        T=$(next_epoch "$(printf '%02d:00' "$h")")
+        [ "$T" -lt "$NEXT" ] && NEXT=$T
+    done
+
+    sleep $(( NEXT - NOW ))
 
     HOUR=$(date +%-H)
     MINUTE=$(date +%-M)
-    DAY=$(date +%u)
 
     if [ "$HOUR" -eq 22 ] && [ "$MINUTE" -eq 30 ]; then
-        notify-send --urgency=critical --icon="dialog-information" "Notice" "Start winding down for sleep."
+        notify-send --urgency=critical --icon="dialog-information" "Notice" "Start winding down for sleep. Log on Obsidian and do your night routine."
         paplay /usr/share/sounds/freedesktop/stereo/complete.oga
-    elif [ "$HOUR" -eq 23 ] && [ "$MINUTE" -eq 20 ]; then
+    elif [ "$HOUR" -eq 23 ] && [ "$MINUTE" -eq 0 ]; then
         notify-send --urgency=critical --icon="dialog-information" "Bedtime" "Stop what you're doing and go to sleep now."
         paplay /usr/share/sounds/freedesktop/stereo/bell.oga
-    elif [ "$HOUR" -eq 17 ] && [ "$MINUTE" -eq 0 ] && { [ "$DAY" -eq 1 ] || [ "$DAY" -eq 3 ]; }; then
-        notify-send --urgency=critical --icon="dialog-information" "Notice" "Time for your workout!"
-        paplay /usr/share/sounds/freedesktop/stereo/complete.oga
-    elif [ "$HOUR" -eq 7 ] && [ "$MINUTE" -eq 0 ] && [ "$DAY" -eq 6 ]; then
-        notify-send --urgency=critical --icon="dialog-information" "Notice" "Time for your workout!"
-        paplay /usr/share/sounds/freedesktop/stereo/complete.oga
-    else
-        if [ $(( HOUR % 2 )) -eq 0 ]; then
-            notify-send --urgency=normal --icon="dialog-information" "Reminder" "Stand up and stretchhhh"
-            paplay /usr/share/sounds/freedesktop/stereo/message.oga
-        else
-            notify-send --urgency=normal --icon="dialog-information" "Reminder" "Drink water and stretchhhhh"
-            paplay /usr/share/sounds/freedesktop/stereo/complete.oga
-        fi
+    elif [ "$MINUTE" -eq 0 ] && [[ " ${WATER_HOURS[*]} " == *" $HOUR "* ]]; then
+        notify-send --urgency=low --expire-time="$WATER_POPUP_MS" --hint=int:transient:1 --icon="dialog-information" "Reminder" "Drink water"
+        paplay /usr/share/sounds/freedesktop/stereo/message.oga
     fi
 done
 ```
@@ -381,6 +354,14 @@ Environment=DISPLAY=:0
 
 [Install]
 WantedBy=graphical-session.target
+```
+
+restart `water-reminder` when there are changes:
+
+```bash
+chmod +x ~/.local/bin/water_reminder.sh
+systemctl --user restart water-reminder.service
+systemctl --user status water-reminder.service
 ```
 
 

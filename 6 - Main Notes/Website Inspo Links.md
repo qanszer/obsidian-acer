@@ -5,6 +5,9 @@ Tags: [[Links]] [[Coding]]
 
 ---
 
+**Patreon**
+https://www.patreon.com/
+
 **Metalab**
 https://www.metalab.com/?ref=godly
 

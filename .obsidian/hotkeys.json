@@ -185,14 +185,6 @@
       "key": "G"
     }
   ],
-  "editor:toggle-bullet-list": [
-    {
-      "modifiers": [
-        "Shift"
-      ],
-      "key": "-"
-    }
-  ],
   "insert-template": [
     {
       "modifiers": [
@@ -273,6 +265,14 @@
       "modifiers": [
         "Mod",
         "Shift"
+      ],
+      "key": "-"
+    }
+  ],
+  "editor:toggle-bullet-list": [
+    {
+      "modifiers": [
+        "Alt"
       ],
       "key": "-"
     }

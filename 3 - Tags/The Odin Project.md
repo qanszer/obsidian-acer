@@ -23,8 +23,9 @@ Ended: July 17, 2026
 **Total Duration**: 
 
 #### 01 - Intermediate HTML and CSS
-Started: 
+Started: July 18, 2026
 Ended: 
+Note: got busy with acads so I stopped for a long time at grids
 
 **Total Duration**: 
 

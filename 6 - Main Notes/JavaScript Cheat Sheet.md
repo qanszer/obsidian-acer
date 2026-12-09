@@ -2204,6 +2204,103 @@ highlight(div);
 
 https://javascript.info/object
 
+Since constructors can be called without using `new` by mistake, which would cause hard-to-track errors as it won’t do all the new object and `this` binding stuff, we should safeguard them. You can use the `new.target` meta-property like this, which will throw an error if `Player` is called without `new`:
+
+```javascript
+function Player(name, marker) {
+  if (!new.target) {
+    throw Error("You must use the 'new' operator to call the constructor");
+  }
+  this.name = name;
+  this.marker = marker;
+  this.sayName = function() {
+    console.log(this.name);
+  };
+}
+```
+
+## Prototypes
+
+What is the purpose of defining properties and functions on a prototype?
+
+We can narrow it down to two reasons:
+
+1. We can define properties and functions common among all objects on a prototype to save memory. Defining every property and function takes up a lot of memory, especially if you have a lot of common properties and functions, and a lot of created objects! Defining them on a centralized, shared object which the objects have access to, thus saves memory.
+2. The second reason is to allow multiple objects to share and reuse behavior through JavaScript’s prototypal inheritance mechanism, such as allowing `player1` and `player2` to access functions like `.sayHello` defined on `Player.prototype`.
+
+The difference is where the function lives. Both versions work the same from the outside. The prototype version just stores one copy instead of one per object, which matters when you create many instances.
+
+**Example of Prototypal Inheritance**
+
+```js
+function Person(name) {
+  this.name = name;
+}
+
+Person.prototype.sayName = function() {
+  console.log(`Hello, I'm ${this.name}!`);
+};
+
+function Player(name, marker) {
+  this.name = name;
+  this.marker = marker;
+}
+
+Player.prototype.getMarker = function() {
+  console.log(`My marker is "${this.marker}"`);
+};
+
+Object.getPrototypeOf(Player.prototype); // returns Object.prototype
+
+// Now make `Player` objects inherit from `Person`
+Object.setPrototypeOf(Player.prototype, Person.prototype);
+Object.getPrototypeOf(Player.prototype); // returns Person.prototype
+
+const player1 = new Player("steve", "X");
+const player2 = new Player("also steve", "O");
+
+player1.sayName(); // Hello, I'm steve!
+player2.sayName(); // Hello, I'm also steve!
+
+player1.getMarker(); // My marker is "X"
+player2.getMarker(); // My marker is "O"
+
+```
+
+The prototype chain has to be set up using this function _before_ creating any objects. Using `setPrototypeOf()` after objects have already been created can result in performance issues.
+
+**Store method inside a variable**
+
+```js
+let car = {
+    brand: 'Honda',
+    getBrand: function () {
+        return this.brand;
+    }
+}
+
+let brand = car.getBrand.bind(car);
+
+console.log(brand());
+```
+
+**Use `bind` on a different object**
+
+```js
+let car = {
+    brand: 'Honda',
+    getBrand: function () {
+        return this.brand;
+    }
+}
+
+let bike = {
+    brand: 'Harley Davidson'
+}
+
+let brand = car.getBrand.bind(bike);
+console.log(brand()); // Harley Davidson
+```
 
 
 ---

@@ -92,7 +92,7 @@ body
     --background-modifier-border:    #434c5e;
 
     --cursor-line-background:        rgba(var(--light0), 0.9);
-    /* --cursor-line-background:        #262b36; */
+    --cursor-line-background:        transparent;
 
 
     --text-normal:                   #dbdee2;
@@ -144,6 +144,7 @@ body
 
     --code-normal:                   var(--light3);
     --code-background:               #21242b;
+    --code-background-focused:         #21242b;
 
     --mermaid-note:                  var(--frost3);
     --mermaid-loopline:              var(--frost1);

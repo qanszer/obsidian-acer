@@ -479,6 +479,103 @@ p {
 ```
 
 
+### Grid
+[More info](https://www.theodinproject.com/lessons/node-path-intermediate-html-and-css-positioning-grid-elements#introduction)
+
+Massive reference: [A Complete Guide to CSS Grid Layout | CSS-Tricks](https://css-tricks.com/complete-guide-css-grid-layout/)
+
+```css
+.container {
+  display: grid;
+  grid-template-columns: 50px 50px;
+  grid-template-rows: 50px 50px;
+  grid-auto-rows: 50px;
+}
+```
+
+```css
+grid-template-columns: 50px 50px;
+grid-template-rows: 50px 50px;
+
+/* or */
+
+grid-template: 50px 50px / 50px 50px;
+```
+
+```css
+column-gap: 10px;
+row-gap: 10px;
+
+/* or */
+
+gap: 10px;
+```
+
+```css
+grid-column-start: 1;
+grid-column-end: 6;
+grid-row-start: 1;
+grid-row-end: 3;
+
+/* or */
+
+grid-column: 1 / 6;
+grid-row: 1 / 3;
+
+/* or */
+
+grid-area: 1 / 1 / 3 / 6;
+```
+
+Naming method example for grid areas:
+
+```html
+<div class="container">
+  <div class="room" id="living-room">Living Room</div>
+  <div class="room" id="kitchen">Kitchen</div>
+  <div class="room" id="bedroom">Bedroom</div>
+  <div class="room" id="bathroom">Bathroom</div>
+  <div class="room" id="closet">Closet</div>
+</div>
+```
+
+```css
+.container {
+  display: inline-grid;
+  grid-template: 40px 40px 40px 40px 40px / 40px 40px 40px 40px 40px;
+  background-color: lightblue; 
+  grid-template-areas:
+    "living-room living-room living-room living-room living-room"
+    "living-room living-room living-room living-room living-room"
+    "bedroom bedroom bathroom kitchen kitchen"
+    "bedroom bedroom bathroom kitchen kitchen"
+    "closet closet . . ."    
+}
+
+.room {
+  border: 1px solid;
+  font-size: 50%;
+  text-align: center;
+}
+
+#living-room {
+   grid-area:  living-room;
+}
+#kitchen {
+  grid-area: kitchen;
+}
+#bedroom {
+  grid-area: bedroom;
+}
+#bathroom {
+  grid-area: bathroom;
+}
+#closet {
+  grid-area: closet;
+}
+```
+
+
 ---
 
 # CSS Good Practices
