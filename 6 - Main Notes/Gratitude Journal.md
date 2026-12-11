@@ -10,12 +10,26 @@ Tags: [[Christianity]], [[Reflection]], [[Healthy-Living]], [[Thoughts]]
 List of good and great things God has done to me so that I can look back on how good He has been to me.
 
 
+December 11, 2026
+- Thankful that I'm keeping up with my roadmap for learning React this vacation
+- Thankful that I was able to focus and got 2 hours in for learning programming this morning
+- I'm thankful for the realization that every thought, strength, intellect, talent I have belongs to God
+
+December 10, 2026
+- Happy to be able to do most of my wanted habits for today
+- Feels great to overcome temptations for the day
+- Happy to have a reading date with eli
+- Nice to feel the DOMs from exercising my legs yesterday
+
 December 6, 2026
 - Thankful that my busyness in acads is finally done
 - Feeling great that I finished intermediate HTML and CSS in Odin
 
 December 5, 2026
 - Thankful for a high grade on my mobdev subject and got a good job from sir
+
+---
+### November
 
 November 30, 2026
 - Grateful that I have progress on the askly project for today again

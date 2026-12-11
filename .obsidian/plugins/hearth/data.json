@@ -119,7 +119,7 @@
               "icon": "quote",
               "target": "6 - Main Notes/Quotes",
               "type": "note",
-              "scaleCol": 1.5,
+              "scaleCol": 2,
               "scaleRow": 1
             },
             {
@@ -128,7 +128,7 @@
               "icon": "hand-coins",
               "target": "6 - Main Notes/Gratitude Journal",
               "type": "note",
-              "scaleCol": 3.5,
+              "scaleCol": 4,
               "scaleRow": 1
             },
             {
@@ -137,16 +137,7 @@
               "icon": "shirt",
               "target": "6 - Main Notes/Worn Clothing Logs",
               "type": "note",
-              "scaleCol": 4.5,
-              "scaleRow": 1
-            },
-            {
-              "id": "action-switcher:open",
-              "label": "Dopamine Tracking",
-              "icon": "clipboard-clock",
-              "target": "6 - Main Notes/Dopamine Tracking",
-              "type": "note",
-              "scaleCol": 5.5,
+              "scaleCol": 5,
               "scaleRow": 1
             },
             {
@@ -155,7 +146,7 @@
               "icon": "book-a",
               "target": "6 - Main Notes/Bible Verse Logs",
               "type": "note",
-              "scaleCol": 2.5,
+              "scaleCol": 3,
               "scaleRow": 1
             }
           ],
@@ -165,8 +156,8 @@
           "x": 0,
           "y": 5,
           "id": "card-mx1b1xsb-4-4243",
-          "fx": 0.09329647546648238,
-          "fw": 0.8140981340704907,
+          "fx": 0.11399317406143344,
+          "fw": 0.7726962457337884,
           "fy": 0,
           "fh": 200,
           "tileAutoFlow": true

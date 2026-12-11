@@ -2304,6 +2304,179 @@ console.log(brand()); // Harley Davidson
 
 
 ---
+
+## JSON
+
+Useful JSON Formatter: https://jsonformatter.curiousconcept.com/
+
+**There are 2 types:**
+
+1. Object literal
+```js
+'{"name":"John", "age":30, "car":null}'
+```
+2. Array
+```js
+'["Ford", "BMW", "Fiat"]'
+```
+
+
+### JSON.parse()
+[More info](https://www.w3schools.com/js/js_json_parse.asp)
+
+This method is used to convert JSON from a web server into something useable for JavaScript code.
+
+Syntax
+```js
+JSON.parse(text, reviver)
+```
+
+Example for Object
+```js
+A JSON object becomes a JavaScript object.
+
+const text = '{"name":"John","age":30,"city":"New York"}';  
+  
+const person = JSON.parse(text);  
+  
+let name= person.name;
+```
+
+Example for Array
+```js
+const text = '["Ford","Volvo","BMW"]';  
+  
+const cars = JSON.parse(text);  
+  
+let name= cars[0];
+```
+
+Example for other values
+```js
+value = JSON.parse('"John"');  
+value = JSON.parse('42');  
+value = JSON.parse('true');  
+value = JSON.parse('null');
+```
+
+JSON.parse() expects JSON text, not a JavaScript object.
+
+
+Use try...catch to for possible syntax errors
+```js
+const text = "{name:'John'}";  
+  
+try {  
+  const person = JSON.parse(text);  
+}  
+catch(error) {  
+  myDisplayer(error);  
+}
+```
+
+
+Using reviver parameter to revert JSON text into their real values; in this case age 30 string to a real number 30:
+```js
+const text = '{"name":"John","age":"30"}';  
+  
+const person = JSON.parse(text, function(key, value) {  
+// Convert the age to a number  
+  if (key === "age") {  
+    return Number(value);  
+  }  
+// Return other keys/values unchanged  
+  return value;  
+});  
+  
+typeof person.age; // number
+```
+
+This time for a date object value, which needs the `new` keyword
+```js
+let text = '{"event": "Conference", "date": "2026-07-22T11:28:00.000Z"}';  
+  
+const myObject = JSON.parse(text, (key, value) => {  
+// Convert date string to a Date object  
+  if (key === "date") {  
+    return new Date(value); // Converts the string back to a Date object  
+  }  
+// Return other keys/values unchanged  
+  return value;  
+});  
+  
+typeof myObject.date; // object
+```
+
+
+### JSON.stringify()
+[More info](https://www.w3schools.com/js/js_json_stringify.asp)
+
+This method is used to convert JavaScript value into JSON text to be transmitted to a web server. It returns a text string.
+
+Syntax
+```js
+JSON.stringify(value, replacer, space)
+```
+
+Example for Object
+```js
+// Create a JavaScript object  
+const person = {  
+  name: "John",  
+  age: 30,  
+  city: "New York"  
+};  
+  
+// Convert the object to a JSON text  
+const text = JSON.stringify(person);
+```
+
+Example for Array
+```js
+// Create a JavaScript array  
+const cars = ["Ford", "Volvo", "BMW"];  
+  
+// Convert the array to a JSON text  
+const text = JSON.stringify(cars);
+```
+
+Example for other values
+```js
+JSON.stringify("John");  
+JSON.stringify(42);  
+JSON.stringify(false);  
+JSON.stringify(Boolean(0));  
+JSON.stringify(true);  
+JSON.stringify(Boolean(1));  
+  
+// These return "null"  
+JSON.stringify(null);  
+JSON.stringify(NaN);  
+JSON.stringify(Infinity);  
+  
+// This returns undefined (not JSON text)  
+JSON.stringify(undefined);
+```
+
+Good practice to make it easier to read:
+```js
+const person = {  
+  name: "John",  
+  age: 30,  
+  city: "New York"  
+};  
+  
+let text = JSON.stringify(person, null, 1);
+ 
+// this gives out this:
+// { "name": "John", "age": 30, "city": "New York" }
+
+// instead of this:
+// {"name":"John","age":30,"city":"New York"} 
+```
+
+
+---
 # References
 
 

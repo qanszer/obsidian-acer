@@ -5,9 +5,6 @@ Tags: [[Healthy-Living]], [[Tracking]]
 
 ---
 
-# Personal Dopamine Tracking
-
----
 ## Year 2026
 
 ### September
