@@ -2305,7 +2305,7 @@ console.log(brand()); // Harley Davidson
 
 ---
 
-## JSON
+# 10 - JSON
 
 Useful JSON Formatter: https://jsonformatter.curiousconcept.com/
 
@@ -2321,7 +2321,7 @@ Useful JSON Formatter: https://jsonformatter.curiousconcept.com/
 ```
 
 
-### JSON.parse()
+## JSON.parse()
 [More info](https://www.w3schools.com/js/js_json_parse.asp)
 
 This method is used to convert JSON from a web server into something useable for JavaScript code.
@@ -2408,7 +2408,7 @@ typeof myObject.date; // object
 ```
 
 
-### JSON.stringify()
+## JSON.stringify()
 [More info](https://www.w3schools.com/js/js_json_stringify.asp)
 
 This method is used to convert JavaScript value into JSON text to be transmitted to a web server. It returns a text string.
@@ -2474,6 +2474,223 @@ let text = JSON.stringify(person, null, 1);
 // instead of this:
 // {"name":"John","age":30,"city":"New York"} 
 ```
+
+
+---
+# 11 - Asynchronous Code
+[Asynchronous Code | The Odin Project](https://www.theodinproject.com/lessons/node-path-javascript-asynchronous-code#introduction)
+
+Since JavaScript is the language of the web, there are some functions that by necessity are going to take a decent amount of time to complete, such as fetching data from a server to display on your site. For this reason, JavaScript includes support for asynchronous functions, or to put it another way, functions that can happen in the background while the rest of your code executes.
+
+### Promises
+
+Essentially, a promise is an object that might produce a value at some point in the future.
+
+Constructor syntax:
+```javascript
+let promise = new Promise(function(resolve, reject) {
+  // executor (the producing code, "singer")
+});
+```
+
+When the executor obtains the result, be it soon or late, doesn’t matter, it should call one of these callbacks:
+
+- `resolve(value)` — if the job is finished successfully, with result `value`.
+- `reject(error)` — if an error has occurred, `error` is the error object.
+
+The `promise` object returned by the `new Promise` constructor has these internal properties:
+
+- `state` — initially `"pending"`, then changes to either `"fulfilled"` when `resolve` is called or `"rejected"` when `reject` is called.
+- `result` — initially `undefined`, then changes to `value` when `resolve(value)` is called or `error` when `reject(error)` is called.
+
+![[Pasted image 20261212101858.png]]
+
+
+**Complete example syntax**
+
+```js
+let promise = new Promise((resolve, reject) => {
+  if (success) resolve("done");
+  else reject(new Error("failed"));
+});
+
+promise
+  .then(result => alert(result))
+  .catch(error => alert(error))
+  .finally(() => console.log("done"));
+```
+
+- **Consumer:** always handle rejection with `.catch()` or `try/catch` around `await`. An unhandled rejection triggers an `unhandledrejection` event in browsers and crashes the process in modern Node.
+- **Executor:** only call `reject` if the operation can fail. A promise that just wraps a timer never needs one:
+
+
+---
+# 12 - APIs
+
+Application Programming Interfaces (APIs) are like the waiters inside a restaurant, who delivers your request to the kitchen(server) and then brings it back to you for you to do whatever with the response.
+
+Example usage of API
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Document</title>
+</head>
+<body>
+  <img src="#">
+  <script>
+    const img = document.querySelector('img');
+    fetch('https://api.giphy.com/v1/gifs/random?rating=g&tag=cats&api_key=I2rjgnrx6O9PpamBPLuMDCUIdJisdUvD')
+        .then((response) => {
+            return response.json();
+        })
+        .then((response) => {
+            img.src = response.data.images.original.url;
+        })
+        .catch(function (error) {
+            console.error(error);
+        });
+  </script>
+</body>
+</html>
+```
+
+Useful MDN docs for properties for `response`:
+https://developer.mozilla.org/en-US/docs/Web/API/Response
+
+
+---
+# 13 - Async and Await
+
+Asynchronous code can become difficult to follow when it has a lot of things going on. `async` and `await` are two keywords that can help make asynchronous code read more like synchronous code. This can help code look cleaner while keeping the benefits of asynchronous code.
+
+For example, the two code blocks below do the exact same thing. They both get information from a server, process it, and return a promise.
+
+```javascript
+function getPersonsInfo(name) {
+  return server.getPeople().then(people => {
+    return people.find(person => { return person.name === name });
+  });
+}
+```
+
+```javascript
+async function getPersonsInfo(name) {
+  const people = await server.getPeople();
+  const person = people.find(person => { return person.name === name });
+  return person;
+}
+```
+
+## Async
+
+The `async` keyword is what lets the JavaScript engine know that you are declaring an asynchronous function. This is required to use `await` inside any function. When a function is declared with `async`, it automatically returns a promise; returning in an `async` function is the same as resolving a promise. Likewise, throwing an error will reject the promise.
+
+## Await
+
+`await` does the following: it tells JavaScript to wait for an asynchronous action to finish before continuing the function. It’s like a ‘pause until done’ keyword. The `await` keyword is used to get a value from a function where you would normally use `.then()`. Instead of calling `.then()` after the asynchronous function, you would assign a variable to the result using `await`. Then you can use the result in your code as you would in your synchronous code.
+
+## Errors
+
+Use `try..catch` to handle errors
+
+```js
+async function getPersonsInfo(name) {
+  try {
+    const people = await server.getPeople();
+    const person = people.find(person => { return person.name === name });
+    return person;
+  } catch (error) {
+    console.error(error);
+  }
+}
+```
+
+## Examples
+
+Example of refactoring a normal promise function into using `async/await`
+
+```js
+// normal promise
+const img = document.querySelector('img');
+fetch('https://api.giphy.com/v1/gifs/random?rating=g&tag=cats&api_key=I2rjgnrx6O9PpamBPLuMDCUIdJisdUvD')
+	.then((response) => {
+		return response.json();
+	})
+	.then((response) => {
+		img.src = response.data.images.original.url;
+	})
+	.catch(function (error) {
+		console.error(error);
+	});
+```
+
+```js
+// using async/await
+const img = document.querySelector('img');
+async function getCats() {
+	try {
+		const response = await fetch('https://api.giphy.com/v1/gifs/random?rating=g&tag=cats&api_key=I2rjgnrx6O9PpamBPLuMDCUIdJisdUvD');
+		const catData = await response.json();
+		img.src = catData.data.images.original.url;
+	} catch (error) {
+		console.error(error);
+	}
+}
+getCats();
+```
+
+
+Another example:
+
+```javascript
+async function showAvatar() {
+
+  // read our JSON
+  let response = await fetch('/article/promise-chaining/user.json');
+  let user = await response.json();
+
+  // read github user
+  let githubResponse = await fetch(`https://api.github.com/users/${user.name}`);
+  let githubUser = await githubResponse.json();
+
+  // show the avatar
+  let img = document.createElement('img');
+  img.src = githubUser.avatar_url;
+  img.className = "promise-avatar-example";
+  document.body.append(img);
+
+  // wait 3 seconds
+  await new Promise((resolve, reject) => setTimeout(resolve, 3000));
+
+  img.remove();
+
+  return githubUser;
+}
+
+showAvatar();
+```
+
+## Multiple promises
+
+When we need to wait for multiple promises, we can wrap them in `Promise.all` and then `await`:
+
+```javascript
+// wait for the array of results
+let results = await Promise.all([
+  fetch(url1),
+  fetch(url2),
+  ...
+]);
+```
+
+
+---
+
+Weather
+ZVFPUYJ8VQYYVNMZB5KK57HHG
 
 
 ---

@@ -24,11 +24,11 @@ With your capstone starting in **January 2027**, everything non-essential has be
 
 ---
 
-2. JavaScript Course (Dec 8 – Dec 19)
+2. JavaScript Course (Dec 8 – Dec 18)
 
 **Goal:** Learn modern data structures, ES6 imports/exports, Git collaboration, and API fetching. Keep the 3 mini-projects very ugly and basic—just make the code work.
 
-**Organizing Your JavaScript Code**
+**Organizing Your JavaScript Code** (Dec 8-11)
 
 - **Organizing Code with Objects**
 - **Object Constructors**
@@ -38,18 +38,18 @@ With your capstone starting in **January 2027**, everything non-essential has be
 - **ES6 Modules** _(Critical for React)_
 - **JSON** _(Critical for C# backend communication)_
 
-**JavaScript in the Real World**
+**JavaScript in the Real World** (Dec 12)
 
 - **Form Validation with JavaScript**
 
-**Asynchronous JavaScript and APIs**
+**Asynchronous JavaScript and APIs** (Dec 13-16)
 
 - **Asynchronous Code**
 - **Working with APIs**
 - **Async and Await** _(Critical)_
 - **Project: Weather App** _(Your main trial run for fetching API data)_
 
-**Intermediate Git**
+**Intermediate Git** (Dec 17-18)
 
 - **A Deeper Look at Git** _(Skim this)_
 - **Working with Remotes** _(Critical for GitHub)_
@@ -59,7 +59,7 @@ _(Skip everything else in JavaScript: Classes, npm, Webpack, Restaurant Page, To
 
 ---
 
-3. React Course (Dec 20 – Dec 31)
+3. React Course (Dec 19 – Dec 31)
 
 **Goal:** Master modern functional components, state management, page routing, and connecting to external APIs.
 
