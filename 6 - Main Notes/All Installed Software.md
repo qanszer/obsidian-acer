@@ -283,6 +283,14 @@ while true; do
 done
 ```
 
+Restart `battery-alert.sh` after changes:
+
+```bash
+pkill -f battery-alert.sh
+nohup ~/battery-alert.sh >/dev/null 2>&1 &
+pgrep -af battery-alert.sh
+```
+
 
 #### water_reminder.sh
 
