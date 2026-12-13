@@ -10,7 +10,7 @@ This is a list of all of my installed software in case my laptop breaks/gets sto
 
 # Linux (Ubuntu 22.04 LTS)
 
-### Apps
+## Apps
 
 - Tweaks
 - Cisco packet tracer
@@ -46,7 +46,7 @@ This is a list of all of my installed software in case my laptop breaks/gets sto
 - Flathub
 - Plocate
 
-### Gnome Extensions
+## Gnome Extensions
 
 - Blur my shell
 - Color picker
@@ -59,7 +59,7 @@ This is a list of all of my installed software in case my laptop breaks/gets sto
 
 ### Scripts
 
-#### Custom keyboard shortcuts
+### Custom keyboard shortcuts
 
 | Name            | Command                                        | Shortcut                  | Script                                    |
 | --------------- | ---------------------------------------------- | ------------------------- | ----------------------------------------- |
@@ -70,9 +70,9 @@ This is a list of all of my installed software in case my laptop breaks/gets sto
 | Gromit draw     | gromit-mpx --toggle                            | f12                       |                                           |
 
 
-#### Custom scripts
+### Custom scripts
 
-`theme.sh`:
+#### theme.sh
 
 ```bash
 #!/bin/bash
@@ -139,7 +139,7 @@ fi
 ```
 
 
-`apply-scheduled-theme.sh`:
+#### apply-scheduled-theme.sh
 
 ```bash
 #!/bin/bash
@@ -156,7 +156,7 @@ fi
 ```
 
 
-`theme@.service`:
+#### theme@.service
 
 ```bash
 [Unit]
@@ -168,7 +168,7 @@ ExecStart=%h/theme.sh %i
 ```
 
 
-`theme-login.service`:
+#### theme-login.service
 
 ```bash
 [Unit]
@@ -183,7 +183,7 @@ WantedBy=default.target
 ```
 
 
-`theme-light.timer`:
+#### theme-light.timer
 
 ```bash
 [Unit]
@@ -199,7 +199,7 @@ WantedBy=timers.target
 ```
 
 
-`theme-nord.timer`:
+#### theme-nord.timer
 
 ```bash
 [Unit]
@@ -227,19 +227,23 @@ loginctl enable-linger steven
 ```
 
 
-`battery-alert.sh`:
+#### battery-alert.sh
 
 ```bash
 #!/bin/bash
+
+export DISPLAY="${DISPLAY:-:0}"
+export DBUS_SESSION_BUS_ADDRESS="${DBUS_SESSION_BUS_ADDRESS:-unix:path=/run/user/$(id -u)/bus}"
 
 HIGH_THRESHOLD=80  # Alert to unplug
 LOW_THRESHOLD=40   # Alert to plug in
 ALERT_SOUND="/usr/share/sounds/freedesktop/stereo/alarm-clock-elapsed.oga"
 ALERT_SECONDS=2    # Stop the alert sound after this many seconds
+LOW_REPEAT_SECONDS=300  # Repeat the low battery alert this often
 
 # Flags to prevent repeated alerts
 high_alert_sent=false
-low_alert_sent=false
+last_low_alert=0
 
 while true; do
     battery_info=$(upower -i $(upower -e | grep BAT))
@@ -249,7 +253,7 @@ while true; do
     # --- Alert to unplug at high threshold ---
     if [ "$status" = "charging" ] && [ "$battery_level" -ge "$HIGH_THRESHOLD" ]; then
         if [ "$high_alert_sent" = false ]; then
-            notify-send "🔋 Battery Alert" "Battery is at ${battery_level}%. Please unplug to protect battery health."
+            notify-send --urgency=critical "🔋 Battery Alert" "Battery is at ${battery_level}%. Please unplug to protect battery health."
             timeout "$ALERT_SECONDS" paplay "$ALERT_SOUND"
             high_alert_sent=true
         fi
@@ -260,27 +264,27 @@ while true; do
         fi
     fi
 
-    # --- Alert to plug in at low threshold ---
+    # --- Alert to plug in at low threshold (repeats) ---
     if [ "$status" = "discharging" ] && [ "$battery_level" -le "$LOW_THRESHOLD" ]; then
-        if [ "$low_alert_sent" = false ]; then
-            notify-send "⚠️ Battery Low" "Battery is at ${battery_level}%. Please plug in your charger."
+        now=$(date +%s)
+        if [ $(( now - last_low_alert )) -ge "$LOW_REPEAT_SECONDS" ]; then
+            notify-send --urgency=critical "⚠️ Battery Low" "Battery is at ${battery_level}%. Please plug in your charger."
             timeout "$ALERT_SECONDS" paplay "$ALERT_SOUND"
-            low_alert_sent=true
+            last_low_alert=$now
         fi
     else
-        # Reset the low alert flag once it goes above the threshold
+        # Reset once it goes above the threshold
         if [ "$battery_level" -gt "$LOW_THRESHOLD" ]; then
-            low_alert_sent=false
+            last_low_alert=0
         fi
     fi
 
     sleep 60
 done
-
 ```
 
 
-`water_reminder.sh`:
+#### water_reminder.sh
 
 ```bash
 #!/usr/bin/env bash
@@ -337,7 +341,7 @@ done
 ```
 
 
-`water-reminder.service`:
+#### water-reminder.service
 
 ```bash
 [Unit]
@@ -365,7 +369,7 @@ systemctl --user status water-reminder.service
 ```
 
 
-`toggle-recorder.sh`
+#### toggle-recorder.sh
 
 ```bash
 #!/bin/bash

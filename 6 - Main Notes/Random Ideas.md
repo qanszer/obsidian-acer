@@ -37,9 +37,9 @@ A digital/analog indicator for the total voltage used on a given set of time for
 Offer services of changing the overall design and layout of badly designed existing websites.
 
 
+### Jeep Signal
 
 Make a contraption for jeeps where passengers can press a button to signal the driver to stop. This is for drivers who have hearing problems and passengers who dont want to shout to stop the jeep.
-
 
 
 ### Quotes
@@ -47,3 +47,12 @@ Make a contraption for jeeps where passengers can press a button to signal the d
 Cross-platform app wherein the user's device will send random quote notifications throughout the day with the user's own list of quotes that they will input into the system. This can also be a widget.
 
 As for the inputting, it can be one quote at a time or a list of quotes in a certain format. If the user's list is not in the certain format, I should have a built in formatter maybe or just recommend them to use AI to format it as needed.
+
+
+### Answered Prayers
+
+App/website for storing all answered prayers. This can be used as a personal tracker or post it publicly for others to see. It will have a visual map of all your answered prayers. You can also put prayers you have that are not yet answered.
+
+
+
+### 

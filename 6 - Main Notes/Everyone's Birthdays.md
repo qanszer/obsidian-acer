@@ -22,19 +22,30 @@ Marz Buquil - Sep 13
 ## Relatives
 
 Kuya Noynoy - Dec 24
-
+Kuya Carlos - May 31
+Kuya Biking - 
+Ate Sham - 
+JN - 
+Andrei - 
+Fiona - 
 
 ## RCS
 
 Paolo - Sep 24
-Kuya Carlos - May 31
 Alex - Dec 6
 Grace - March 25
+Essiralc - 
 Rouie - December 29
 TJ - October 4
+Jumar - 
+Marshall - 
+Rapha - 
+Wilbert - 
+Nice - 
+Charles - 
+Sophie - 
 
-
-## Scihi
+## Tagb Scihi
 
 Leo - Apr 13
 Chan - Dec 17
@@ -47,25 +58,43 @@ JP - Apr 19
 Perd Clyde - Feb 6
 Carlos - Nov 4
 Mayor Alexis - Dec 29
+Brongski - 
+Concha - 
+Dave Jomoc - 
+Gieson - 
+Karl Cimeni - 
+Zach - 
 
 
 ## HCAS
 
+Icy - Dec 2
 Niño - May 10
+Jazz - 
+Abiog -
+Hans -
+Ferb - 
+Clyde Chuidian - 
+Eyja - 
+Abuzo - 
 
 
+## ParSci
+
+Algen - 
+Andrei - 
+Cassy - 
+Jasper - 
+Kime - 
+Ryan Panes - 
+Vince - 
+Laurence Pangue - 
 
 
+## Professors
 
-
-
-
-
----
-  
-
-  
-
-
-
+Sir Jayson Ocampo - 
+Sir Amado Sapit - 
+Maam Marjolie Molina - 
+Maam Divine - 
 

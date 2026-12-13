@@ -10,6 +10,15 @@ Tags: [[Christianity]], [[Reflection]], [[Healthy-Living]], [[Thoughts]]
 List of good and great things God has done to me so that I can look back on how good He has been to me.
 
 
+December 12, 2026
+- Thankful and happy that I'm ahead of schedule with the react roadmap right now
+- Thankful that I picked up the book Mere Christianity
+- Thankful for the food that I ate
+- Thankful for the new method I learned for afternoon napping
+- Thankful that I got to eat and satisfy my bbq craving
+- Happy to restructure my workout routine to hopefully reduce workout time but and improve results because of hitting the muscles twice a week
+- Happy that my custom scripts are working properly now
+
 December 11, 2026
 - Thankful that I'm keeping up with my roadmap for learning React this vacation
 - Thankful that I was able to focus and got 2 hours in for learning programming this morning
