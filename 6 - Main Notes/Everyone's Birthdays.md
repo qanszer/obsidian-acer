@@ -5,12 +5,9 @@ Tags:
 
 ---
 
-# Everyone's Birthdays
+Birthdays of the people I am close with that I want to greet
 
-Birthdays of Important People to Greet
-
-
-## Fam
+## 00 - Family
 
 Mama - Sep 15
 Papa - Aug 4
@@ -19,17 +16,106 @@ David - May 3
 
 Marz Buquil - Sep 13
 
-## Relatives
+---
+## 01 - Relatives
+
+### Papa's
 
 Kuya Noynoy - Dec 24
-Kuya Carlos - May 31
-Kuya Biking - 
-Ate Sham - 
 JN - 
 Andrei - 
 Fiona - 
 
-## RCS
+### Mama's
+
+Kuya Carlos - May 31
+Kuya Biking - 
+Ate Sham - 
+
+---
+## 02 - Church
+
+### Dgroup
+
+Kuya Paul - Dec 15
+Pat - 
+Brent - 
+Lawrence - 
+JC - 
+Migs - 
+Raf - 
+Min - 
+Elijah - 
+Jehu - 
+Azi - 
+Amos - 
+DJ - 
+
+### Disciples
+
+Eze - 
+Khyle - 
+JM - 
+
+### Live Prod
+
+Kuya Les - 
+Kuya Roevelle - 
+Kuya Raymund - 
+Ate Aleli - 
+Ate Angel - 
+Hana - 
+Hann - 
+Ivan - 
+Kuya Jack - 
+Jaryl - 
+Banjo - 
+Disty - 
+Zild - 
+Ate Ady - 
+
+---
+## 03 - School
+
+### Adu
+
+Duke - 
+Joseph - 
+Dominic - 
+Laurence - 
+Kirk - 
+Jacob -
+Andrei - 
+Ponce - 
+Brandon - 
+Richbert - 
+Azures - 
+Dasig - 
+Rosios - 
+Jayvee - 
+Gab Campana - 
+Adrian Manalo - 
+Elgene Tan - 
+Paw - 
+Carlos - 
+Argian - 
+Kieran - 
+Highsen - 
+Henson - 
+Vengco - 
+Angelo - 
+JB Clamor - 
+Hans - 
+Ilumin - 
+Julio - 
+Khonrad - 
+Gwy - 
+Michael - 
+Patrick - 
+Retuya - 
+Edrick - 
+
+### RCS
 
 Paolo - Sep 24
 Alex - Dec 6
@@ -45,7 +131,7 @@ Nice -
 Charles - 
 Sophie - 
 
-## Tagb Scihi
+### Tagb Scihi
 
 Leo - Apr 13
 Chan - Dec 17
@@ -65,8 +151,7 @@ Gieson -
 Karl Cimeni - 
 Zach - 
 
-
-## HCAS
+### HCAS
 
 Icy - Dec 2
 Niño - May 10
@@ -78,8 +163,7 @@ Clyde Chuidian -
 Eyja - 
 Abuzo - 
 
-
-## ParSci
+### ParSci
 
 Algen - 
 Andrei - 
@@ -90,11 +174,11 @@ Ryan Panes -
 Vince - 
 Laurence Pangue - 
 
-
-## Professors
+### Professors
 
 Sir Jayson Ocampo - 
 Sir Amado Sapit - 
 Maam Marjolie Molina - 
 Maam Divine - 
-
+Sir Alfredo Gilardino (Contemp) - 
+Maam Lislean Latosa - 

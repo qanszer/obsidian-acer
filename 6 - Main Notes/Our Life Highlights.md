@@ -18,7 +18,7 @@ This is a collection of me and my girlfriend's highs and lows in life to remembe
 
 The panelists gave multiple compliments and set them as a standard for the next groups to present. Everything worked out well and were all given credit to God.
 
-![[Pasted image 20260421214550.png]]
-
-
 ---
+
+- The time we went to Maribojoc pier and started tickling each other until you went to the ground and it got very flirty
+- 

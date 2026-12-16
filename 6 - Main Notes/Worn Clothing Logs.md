@@ -18,7 +18,7 @@ These items often have a "barrier" (like an undershirt) or are made of sturdier 
 | ------------------------ | --- | ------- |
 | Orange black hoodie      | 5   | 0       |
 | Overflow black hoodie    | 5   | 0       |
-| Striped black sweater    | 5   | 1       |
+| Striped black sweater    | 5   | 2       |
 | Athlete dark gray hoodie | 5   | 0       |
 | Small gray hoodie        | 5   | 0       |
 | Gray plain sweater       | 5   | 0       |

@@ -128,7 +128,7 @@
               "icon": "hand-coins",
               "target": "6 - Main Notes/Gratitude Journal",
               "type": "note",
-              "scaleCol": 4,
+              "scaleCol": 3,
               "scaleRow": 1
             },
             {
@@ -146,7 +146,7 @@
               "icon": "book-a",
               "target": "6 - Main Notes/Bible Verse Logs",
               "type": "note",
-              "scaleCol": 3,
+              "scaleCol": 4,
               "scaleRow": 1
             }
           ],

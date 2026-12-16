@@ -9,6 +9,13 @@ Tags: [[Christianity]], [[Reflection]], [[Healthy-Living]], [[Thoughts]]
 
 List of good and great things God has done to me so that I can look back on how good He has been to me.
 
+A practical reason for doing this is so that my brain would be rewired to look for the positive things in life more, rather than on the negative things, which would directly improve my quality of life no matter the situation I am in.
+
+
+December 16, 2026
+- Thankful for the progress I've had with the react course so far
+- Thankful with the happy and sweet mood I've had with my call with eli
+- Grateful for the safety and health of my parents
 
 December 14, 2026
 - Thank you Lord that I'm done with the weather app project! now i can move on to intermediate git and then finally start learning reactjs
