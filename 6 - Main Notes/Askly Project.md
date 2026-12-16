@@ -166,15 +166,6 @@ Upvote              (NEW)
 - user ID (FK → User)
 - primary key: (question ID, user ID)
 
----
-
-## Tasks
-
-- finish all the screens
-- add room implementation to all screens
-- duplicate the repo and name it `askly-application`
-- change from room to firebase
-
 
 ---
 

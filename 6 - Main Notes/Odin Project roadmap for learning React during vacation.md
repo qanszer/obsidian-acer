@@ -12,7 +12,9 @@ With your capstone starting in **January 2027**, everything non-essential has be
 
 ---
 
-1. Intermediate HTML & CSS (Finish by Dec 7) **DONE DEC 6**
+### 1. Intermediate HTML & CSS (Finish by Dec 7) 
+
+**DONE DEC 6**
 
 **Goal:** Understand basic 2D layouts, skip the massive final project, and get into JavaScript immediately.
 
@@ -24,7 +26,9 @@ With your capstone starting in **January 2027**, everything non-essential has be
 
 ---
 
-2. JavaScript Course (Dec 8 – Dec 18)
+### 2. JavaScript Course (Dec 8 – Dec 18)
+
+**DONE DEC 15**
 
 **Goal:** Learn modern data structures, ES6 imports/exports, Git collaboration, and API fetching. Keep the 3 mini-projects very ugly and basic—just make the code work.
 
@@ -59,11 +63,11 @@ _(Skip everything else in JavaScript: Classes, npm, Webpack, Restaurant Page, To
 
 ---
 
-3. React Course (Dec 19 – Dec 31)
+### 3. React Course (Dec 19 – Dec 31)
 
 **Goal:** Master modern functional components, state management, page routing, and connecting to external APIs.
 
-**Introduction & Components**
+**Introduction & Components** (Dec 15 – Dec 17)
 
 - **Introduction To React**
 - **Setting Up A React Environment** _(Choose **Vite**)_
@@ -73,13 +77,13 @@ _(Skip everything else in JavaScript: Classes, npm, Webpack, Restaurant Page, To
 - **Rendering Techniques**
 - **Keys In React**
 
-**States And Effects**
+**States And Effects** (Dec 18 – Dec 21)
 
 - **Introduction To State**
 - **More On State**
 - **How To Deal With Side Effects** _(The `useEffect` hook)_
 
-**The React Ecosystem**
+**The React Ecosystem** (Dec 22 – Dec 23)
 
 - **React Router** _(For multi-page navigation)_
 - **Fetching Data In React** _(Connecting to your teammate's ASP.NET API)_
@@ -89,8 +93,18 @@ _(Skip everything else in React: CV Application, Memory Card, Class Based Compon
 
 ---
 
-January 2027 Launch
+Your Updated Dec 15 – Dec 31 React Roadmap
 
-Once you finish **Fetching Data In React**, you are officially ready. Stop doing tutorials, set up your GitHub repositories with your team of 4, and start building your capstone UI.
+**Phase 1: Core React & Hooks (Dec 15 – Dec 23)**
 
-Would you like the **C# CORS code snippet** for your backend teammate now so you can save it in your project notes for January?
+- Introduction & Components (Dec 15 – Dec 17)
+- States And Effects (Dec 18 – Dec 21)
+- The React Ecosystem (Dec 22 – Dec 23)
+
+**Phase 2: Capstone Dress-Rehearsal App (Dec 24 – Dec 31)**
+
+- **Multi-Page Navigation** (React Router): Set up 3 routes (`/`, `/items`, and `/items/:id`) with a shared navigation bar so you know how to switch pages without reloading.
+    
+- **Live API Fetching** (useEffect + fetch): Fetch real JSON data from a free mock REST API (like JSONPlaceholder or FakeStoreAPI) with loading and error states displayed on screen.
+    
+- **CRUD Forms & State** (useState + Props): Add a controlled form to create a new item, a search/filter bar, and a delete button that updates the list in state—mirroring exact C# ASP.NET endpoints (`GET`, `POST`, `DELETE`).

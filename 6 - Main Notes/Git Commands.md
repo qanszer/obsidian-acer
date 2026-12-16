@@ -5,8 +5,34 @@ Tags: [[Terminal]], [[Git]], [[Github]], [[Coding]], [[The Odin Project]]
 
 ---
 
-# Git Commands
+## Global Git Setup
 
+Do this first anywhere in your terminal so that you can do `git commit` without using the `-m` option:
+```bash
+git config --global core.editor "code --wait"
+```
+
+Permanently skip --set-upstream when pushing on branches, enter this:
+```bash
+git config --global push.autoSetupRemote true
+```
+
+Permanently clear a deleted branch from remote to local automatically:
+```bash
+git config --global fetch.prune true
+```
+
+## Best Practices
+
+- If working on a team project, make sure rewriting history is safe to do and others know you’re doing it.
+- Ideally, stick to using the commands `commit --amend`, `rebase`, `reset`, and `push --force` only on branches that you’re working with by yourself.
+- Using the `-f` flag to force something should scare you, and you better have a really good reason for using it.
+- Don’t push after every single commit, changing published history should be avoided when possible.
+- Regarding the specific commands:
+    1. For `git commit --amend` never amend commits that have been pushed to remote repositories.
+    2. For `git rebase` never rebase a repository that others may work off of.
+    3. For `git reset` never reset commits that have been pushed to remote repositories.
+    4. For `git push --force` only use it when appropriate, use it with caution, and preferably default to using `git push --force-with-lease`.
 
 ## Workflow
 
@@ -84,7 +110,7 @@ git branch -D feature/user-auth
 | **Fetch & switch to remote branch** | `git switch <remote-branch>`    |
 
 ---
-
+## Common Git Commands
 
 This is a reference list of my most commonly used Git commands
 
@@ -122,8 +148,12 @@ git commit --ammend
 ```
 
 
-----
+---
+## Resolving Merge Conflicts
 
+https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/about-merge-conflicts
+
+---
 ## Duplicate your own already-existing repository
 
 ```bash
@@ -145,29 +175,6 @@ rm -rf OLD-REPOSITORY-NAME.git
 git clone https//github.com/new-repository-name
 ```
 
-
----
-
-The basic Git syntax is program | action | destination.
-
-For example,
-- git add . is read as git | add | ., where the period represents everything in the current directory;
-- git commit -m "message" is read as git | commit -m | "message"; and
-- git status is read as git | status | (no destination).
-
----
-
-## Git Repo Setup
-
-Permanently skip --set-upstream when pushing on branches, enter this:
-```bash
-git config --global push.autoSetupRemote true
-```
-
-Permanently clear a deleted branch from remote to local automatically:
-```bash
-git config --global fetch.prune true
-```
 
 ---
 # References

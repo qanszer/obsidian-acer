@@ -10,6 +10,16 @@ Tags: [[Christianity]], [[Reflection]], [[Healthy-Living]], [[Thoughts]]
 List of good and great things God has done to me so that I can look back on how good He has been to me.
 
 
+December 14, 2026
+- Thank you Lord that I'm done with the weather app project! now i can move on to intermediate git and then finally start learning reactjs
+- Thankful that miming can still recover from his injuries from outside
+- Thankful for eli's recovery and progress on her thesis
+
+December 13, 2026
+- Thank you Lord for the prayer together with Eli
+- Thank you for the movie family time I had tonight
+- Thank you for the life of kuya Noynoy for helping with the tuition payment last semester which I only knew tonight
+
 December 12, 2026
 - Thankful and happy that I'm ahead of schedule with the react roadmap right now
 - Thankful that I picked up the book Mere Christianity
